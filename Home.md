@@ -1,0 +1,1 @@
+Please visit the GitLab wiki: https://gitlab.com/john89/api_open_studio_admin/-/wikis/Home/Home
